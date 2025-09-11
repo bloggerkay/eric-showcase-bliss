@@ -3,43 +3,101 @@ import ProjectCard from './ProjectCard';
 const Projects = () => {
   const projects = [
     {
+      title: 'Instant LoanFlow',
+      description: 'Advanced loan management system with automated workflows, real-time processing, and comprehensive analytics. Built with modern TypeScript architecture for financial institutions.',
+      technologies: ['TypeScript', 'React', 'Node.js', 'PostgreSQL'],
+      githubUrl: 'https://github.com/EricKirikou/instant-loanflow'
+    },
+    {
+      title: 'Presence-Aware Checkin System',
+      description: 'Smart attendance tracking system with real-time presence detection, automated check-ins, and comprehensive reporting dashboard for organizations.',
+      technologies: ['TypeScript', 'React', 'Socket.io', 'MongoDB'],
+      githubUrl: 'https://github.com/EricKirikou/presence-aware-checkin-system'
+    },
+    {
+      title: 'Flick Admin Viewer',
+      description: 'Powerful admin dashboard with advanced data visualization, user management, and real-time monitoring capabilities for content management systems.',
+      technologies: ['TypeScript', 'React', 'Chart.js', 'Express'],
+      githubUrl: 'https://github.com/EricKirikou/flick-admin-viewer'
+    },
+    {
+      title: 'Attendance API',
+      description: 'RESTful API service for attendance management with automated tracking, reporting features, and integration capabilities for various platforms.',
+      technologies: ['JavaScript', 'Node.js', 'Express', 'MongoDB'],
+      githubUrl: 'https://github.com/EricKirikou/attendane-api'
+    },
+    {
+      title: 'HeartSync',
+      description: 'Healthcare monitoring application with real-time vital sign tracking, patient management, and medical data analytics for healthcare providers.',
+      technologies: ['TypeScript', 'React', 'WebRTC', 'Firebase'],
+      githubUrl: 'https://github.com/EricKirikou/heartsync'
+    },
+    {
+      title: 'Flawless by Ina',
+      description: 'Beautiful e-commerce platform for beauty and wellness products with modern design, payment integration, and inventory management.',
+      technologies: ['TypeScript', 'Next.js', 'Stripe', 'Supabase'],
+      githubUrl: 'https://github.com/EricKirikou/flawlessbyina'
+    },
+    {
+      title: 'Owner Empire Hub',
+      description: 'Comprehensive property management platform with tenant tracking, maintenance scheduling, and financial reporting for real estate professionals.',
+      technologies: ['TypeScript', 'React', 'PostgreSQL', 'AWS'],
+      githubUrl: 'https://github.com/EricKirikou/owner-empire-hub'
+    },
+    {
+      title: 'School Management System',
+      description: 'Complete school administration platform with student information management, grade tracking, and parent communication features.',
+      technologies: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+      githubUrl: 'https://github.com/EricKirikou/sm'
+    },
+    {
+      title: 'iPad Unlock Beacon',
+      description: 'Innovative proximity-based device unlock system using Bluetooth beacons for seamless and secure device access in educational environments.',
+      technologies: ['TypeScript', 'React Native', 'Bluetooth', 'iOS'],
+      githubUrl: 'https://github.com/EricKirikou/ipad-unlock-beacon'
+    },
+    {
+      title: 'School Flow Dynamo UI',
+      description: 'Dynamic user interface for educational workflow management with intuitive design patterns and real-time collaboration features.',
+      technologies: ['TypeScript', 'React', 'Redux', 'Material-UI'],
+      githubUrl: 'https://github.com/EricKirikou/school-flow-dynamo-ui'
+    },
+    {
+      title: 'SMS Service Platform',
+      description: 'Robust SMS messaging service with bulk messaging capabilities, delivery tracking, and API integration for businesses.',
+      technologies: ['JavaScript', 'Node.js', 'Twilio API', 'MongoDB'],
+      githubUrl: 'https://github.com/EricKirikou/sms'
+    },
+    {
       title: 'ElhananCOML',
       description: 'A comprehensive web application deployed on Vercel with modern architecture and responsive design. Features include user authentication, real-time updates, and optimized performance.',
-      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Vercel'],
+      technologies: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
       liveUrl: 'https://elhanancoml.vercel.app',
       githubUrl: 'https://github.com/EricKirikou/elhanancoml'
     },
     {
-      title: 'Production Dashboard',
-      description: 'Advanced analytics dashboard with real-time monitoring, deployment tracking, and performance metrics. Built with modern React patterns and beautiful data visualizations.',
-      technologies: ['React', 'Next.js', 'Chart.js', 'PostgreSQL'],
-      liveUrl: 'https://elhanancoml-lqpd6pnq2-eric-owiredu-akumia-larteys-projects.vercel.app',
-      githubUrl: 'https://github.com/EricKirikou'
+      title: 'PGChem',
+      description: 'Chemical database and analysis platform with molecular visualization, compound search, and educational resources for chemistry students and professionals.',
+      technologies: ['HTML', 'CSS', 'JavaScript', 'Chart.js'],
+      githubUrl: 'https://github.com/EricKirikou/pgchem'
     },
     {
-      title: 'E-Commerce Platform',
-      description: 'Full-stack e-commerce solution with payment integration, inventory management, and admin dashboard. Optimized for performance and scalability.',
-      technologies: ['Node.js', 'Express', 'MongoDB', 'Stripe API'],
-      githubUrl: 'https://github.com/EricKirikou'
+      title: 'PharmageE',
+      description: 'Pharmacy management system with inventory tracking, prescription management, and customer relationship features for modern pharmacies.',
+      technologies: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
+      githubUrl: 'https://github.com/EricKirikou/pharmagee'
     },
     {
-      title: 'Task Management App',
-      description: 'Collaborative task management application with real-time updates, team collaboration features, and intuitive drag-and-drop interface.',
-      technologies: ['React', 'Socket.io', 'Firebase', 'Material-UI'],
-      githubUrl: 'https://github.com/EricKirikou'
+      title: 'Heavens Collection',
+      description: 'Elegant e-commerce platform for luxury items with sophisticated design, payment processing, and customer management features.',
+      technologies: ['JavaScript', 'React', 'Stripe', 'Firebase'],
+      githubUrl: 'https://github.com/EricKirikou/heavenscollection'
     },
     {
-      title: 'Weather Dashboard',
-      description: 'Modern weather application with location-based forecasts, interactive maps, and detailed weather analytics. Features beautiful animations and responsive design.',
-      technologies: ['Vue.js', 'OpenWeather API', 'CSS3', 'PWA'],
-      githubUrl: 'https://github.com/EricKirikou'
-    },
-    {
-      title: 'Portfolio Website',
-      description: 'Personal portfolio website showcasing projects and skills with smooth animations, responsive design, and optimized performance. Built with modern development practices.',
-      technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
-      liveUrl: 'https://eric-lartey.dev',
-      githubUrl: 'https://github.com/EricKirikou'
+      title: 'My Portfolio',
+      description: 'Personal portfolio website showcasing development projects and skills with interactive design and responsive layout.',
+      technologies: ['JavaScript', 'HTML', 'CSS', 'Bootstrap'],
+      githubUrl: 'https://github.com/EricKirikou/myportfolio'
     }
   ];
 
