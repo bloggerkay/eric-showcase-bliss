@@ -77,7 +77,7 @@ const Hero = () => {
               size="icon"
               variant="ghost"
               className="hover:text-primary hover:bg-primary/10 transition-all duration-300"
-              onClick={() => window.open('mailto:eric@example.com', '_blank')}
+              onClick={() => window.open('mailto:bloggerkayrico@gmail.com', '_blank')}
             >
               <Mail className="w-5 h-5" />
             </Button>

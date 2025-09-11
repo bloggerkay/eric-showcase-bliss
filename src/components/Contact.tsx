@@ -15,19 +15,25 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email',
-      value: 'eric.lartey@example.com',
-      href: 'mailto:eric.lartey@example.com'
+      value: 'bloggerkayrico@gmail.com',
+      href: 'mailto:bloggerkayrico@gmail.com'
     },
     {
       icon: Phone,
       title: 'Phone',
-      value: '+233 (0) 123 456 789',
-      href: 'tel:+2330123456789'
+      value: '+233 55 983 9309',
+      href: 'tel:+233559839309'
+    },
+    {
+      icon: Phone,
+      title: 'Phone (Alt)',
+      value: '+233 20 308 7562',
+      href: 'tel:+233203087562'
     },
     {
       icon: MapPin,
       title: 'Location',
-      value: 'Accra, Ghana',
+      value: 'Kumasi, Ghana',
       href: '#'
     }
   ];
