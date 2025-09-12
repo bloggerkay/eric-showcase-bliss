@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
+import ThemeToggle from './ThemeToggle';
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -57,12 +58,15 @@ const Navigation = () => {
             </button>
           </div>
           
-          <Button 
-            onClick={() => scrollToSection('contact')}
-            className="bg-gradient-primary hover:shadow-glow-primary transition-all duration-300"
-          >
-            Get In Touch
-          </Button>
+          <div className="flex items-center space-x-4">
+            <ThemeToggle />
+            <Button 
+              onClick={() => scrollToSection('contact')}
+              className="bg-gradient-primary hover:shadow-glow-primary transition-all duration-300"
+            >
+              Get In Touch
+            </Button>
+          </div>
         </div>
       </div>
     </nav>
