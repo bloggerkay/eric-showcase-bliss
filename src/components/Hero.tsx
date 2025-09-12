@@ -25,17 +25,17 @@ const Hero = () => {
       
       {/* Content */}
       <div className="relative z-10 text-center px-6">
-        <div className="mb-8">
+        <div className="mb-12">
           {/* Profile Image */}
-          <div className="mb-8">
+          <div className="mb-10">
             <img 
               src={ericPhoto} 
               alt="Eric Owiredu Akumia Lartey - Founder & CEO" 
-              className="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto object-cover border-4 border-primary/20 shadow-glow-primary"
+              className="w-36 h-36 md:w-44 md:h-44 rounded-full mx-auto object-cover border-4 border-primary/30 shadow-glow-primary transition-all duration-300 hover:scale-105"
             />
           </div>
           
-          <h1 className="text-5xl md:text-7xl font-bold mb-6">
+          <h1 className="text-5xl md:text-7xl font-bold mb-8">
             <span className="bg-gradient-primary bg-clip-text text-transparent">
               Eric Owiredu
             </span>
@@ -43,11 +43,11 @@ const Hero = () => {
             <span className="text-foreground">Akumia Lartey</span>
           </h1>
           
-          <p className="text-xl md:text-2xl text-muted-foreground mb-4 max-w-2xl mx-auto">
+          <p className="text-xl md:text-2xl text-muted-foreground mb-6 max-w-2xl mx-auto font-medium">
             Founder & CEO | UI/UX Designer | Full-Stack Developer
           </p>
           
-          <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground mb-10 max-w-2xl mx-auto">
             Founder of PingedPort, Kayrico Creative Studio & Erkis Prints
           </p>
           
