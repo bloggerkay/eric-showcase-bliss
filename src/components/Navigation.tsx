@@ -51,6 +51,12 @@ const Navigation = () => {
               Projects
             </button>
             <button 
+              onClick={() => scrollToSection('graphics')}
+              className="text-foreground hover:text-primary transition-colors"
+            >
+              Graphics
+            </button>
+            <button 
               onClick={() => scrollToSection('contact')}
               className="text-foreground hover:text-primary transition-colors"
             >
