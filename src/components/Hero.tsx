@@ -12,7 +12,7 @@ const Hero = () => {
   };
 
   return (
-    <section id="hero" className="min-h-screen relative flex items-center justify-center overflow-hidden">
+    <section id="hero" className="min-h-screen relative flex items-center justify-center overflow-hidden pt-20">
       {/* Background */}
       <div className="absolute inset-0">
         <img 
@@ -24,18 +24,18 @@ const Hero = () => {
       </div>
       
       {/* Content */}
-      <div className="relative z-10 text-center px-6">
-        <div className="mb-12">
-          {/* Profile Image */}
-          <div className="mb-10">
-            <img 
-              src={ericPhoto} 
-              alt="Eric Owiredu Akumia Lartey - Founder & CEO" 
-              className="w-36 h-36 md:w-44 md:h-44 rounded-full mx-auto object-cover border-4 border-primary/30 shadow-glow-primary transition-all duration-300 hover:scale-105"
-            />
-          </div>
-          
-          <h1 className="text-5xl md:text-7xl font-bold mb-8">
+      <div className="relative z-10 text-center px-6 py-20">
+        {/* Profile Image */}
+        <div className="mb-8 animate-fade-in">
+          <img 
+            src={ericPhoto} 
+            alt="Eric Owiredu Akumia Lartey - Founder & CEO" 
+            className="w-40 h-40 md:w-48 md:h-48 rounded-full mx-auto object-cover border-4 border-primary/30 shadow-2xl shadow-primary/20 transition-all duration-500 hover:scale-105 hover:shadow-3xl hover:shadow-primary/30"
+          />
+        </div>
+        
+        <div className="animate-fade-in animation-delay-200">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
             <span className="bg-gradient-primary bg-clip-text text-transparent">
               Eric Owiredu
             </span>
@@ -43,18 +43,18 @@ const Hero = () => {
             <span className="text-foreground">Akumia Lartey</span>
           </h1>
           
-          <p className="text-xl md:text-2xl text-muted-foreground mb-6 max-w-2xl mx-auto font-medium">
+          <p className="text-lg md:text-xl lg:text-2xl text-muted-foreground mb-4 max-w-3xl mx-auto font-medium">
             Founder & CEO | UI/UX Designer | Full-Stack Developer
           </p>
           
-          <p className="text-lg text-muted-foreground mb-10 max-w-2xl mx-auto">
+          <p className="text-base md:text-lg text-muted-foreground/80 mb-10 max-w-2xl mx-auto">
             Founder of PingedPort, Kayrico Creative Studio & Erkis Prints
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
             <Button 
               size="lg"
-              className="bg-gradient-primary hover:shadow-glow-primary transition-all duration-300 transform hover:scale-105"
+              className="bg-gradient-primary hover:shadow-glow-primary transition-all duration-300 transform hover:scale-105 px-8 py-3"
               onClick={() => scrollToSection('projects')}
             >
               View My Work
@@ -62,7 +62,7 @@ const Hero = () => {
             <Button 
               size="lg"
               variant="outline"
-              className="border-primary text-primary hover:bg-primary/10"
+              className="border-primary text-primary hover:bg-primary/10 px-8 py-3"
               onClick={() => scrollToSection('contact')}
             >
               Get In Touch
@@ -74,7 +74,7 @@ const Hero = () => {
             <Button
               size="icon"
               variant="ghost"
-              className="hover:text-primary hover:bg-primary/10 transition-all duration-300"
+              className="hover:text-primary hover:bg-primary/10 transition-all duration-300 hover:scale-110"
               onClick={() => window.open('https://github.com/EricKirikou', '_blank')}
             >
               <Github className="w-5 h-5" />
@@ -82,7 +82,7 @@ const Hero = () => {
             <Button
               size="icon"
               variant="ghost"
-              className="hover:text-primary hover:bg-primary/10 transition-all duration-300"
+              className="hover:text-primary hover:bg-primary/10 transition-all duration-300 hover:scale-110"
               onClick={() => window.open('https://linkedin.com/in/eric-lartey', '_blank')}
             >
               <Linkedin className="w-5 h-5" />
@@ -90,7 +90,7 @@ const Hero = () => {
             <Button
               size="icon"
               variant="ghost"
-              className="hover:text-primary hover:bg-primary/10 transition-all duration-300"
+              className="hover:text-primary hover:bg-primary/10 transition-all duration-300 hover:scale-110"
               onClick={() => window.open('mailto:bloggerkayrico@gmail.com', '_blank')}
             >
               <Mail className="w-5 h-5" />
