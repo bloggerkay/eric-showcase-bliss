@@ -13,6 +13,42 @@ const About = () => {
 
   const experience = [
     {
+      title: 'Founder & CEO',
+      company: 'PingedPort',
+      location: 'Ghana',
+      period: '2023 – Present',
+      type: 'Founder',
+      achievements: [
+        'Founded and leading a software development company specializing in web and mobile applications',
+        'Built a team of developers and designers to deliver scalable digital solutions',
+        'Established partnerships with local and international clients for custom software development'
+      ]
+    },
+    {
+      title: 'Founder & Creative Director',
+      company: 'Kayrico Creative Studio',
+      location: 'Ghana',
+      period: '2022 – Present',
+      type: 'Founder',
+      achievements: [
+        'Founded creative design company focusing on brand identity and digital marketing',
+        'Created visual campaigns that boosted client engagement by 30%',
+        'Delivered comprehensive design solutions for SMEs and organizations'
+      ]
+    },
+    {
+      title: 'Founder',
+      company: 'Erkis Prints',
+      location: 'Ghana',
+      period: '2021 – Present',
+      type: 'Founder',
+      achievements: [
+        'Founded fashion company specializing in custom prints and apparel design',
+        'Developed unique design concepts that blend traditional and modern aesthetics',
+        'Built customer base through innovative marketing and quality products'
+      ]
+    },
+    {
       title: 'Head of Software Development & UI/UX Designer',
       company: 'Joesik Solutions Limited',
       location: 'Accra',
@@ -70,7 +106,8 @@ const About = () => {
           <div className="max-w-4xl mx-auto">
             <p className="text-xl text-muted-foreground mb-6">
               Creative UI/UX Designer, Web Developer, and IT Specialist with 6+ years of diverse experience spanning user
-              interface design, web development, content creation, IT support, and customer engagement.
+              interface design, web development, content creation, IT support, and customer engagement. Founder of PingedPort (software development company), 
+              Kayrico Creative Studio (creative design company), and Erkis Prints (fashion company).
             </p>
             <p className="text-lg text-muted-foreground">
               Skilled in blending human-centered design with technical expertise to deliver solutions that enhance usability, 

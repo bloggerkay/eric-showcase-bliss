@@ -1,6 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { ArrowDown, Github, Linkedin, Mail } from 'lucide-react';
 import heroBg from '@/assets/hero-bg.jpg';
+import ericPhoto from '@/assets/eric-photo.jpg';
 
 const Hero = () => {
   const scrollToSection = (sectionId: string) => {
@@ -25,6 +26,15 @@ const Hero = () => {
       {/* Content */}
       <div className="relative z-10 text-center px-6">
         <div className="mb-8">
+          {/* Profile Image */}
+          <div className="mb-8">
+            <img 
+              src={ericPhoto} 
+              alt="Eric Owiredu Akumia Lartey - Founder & CEO" 
+              className="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto object-cover border-4 border-primary/20 shadow-glow-primary"
+            />
+          </div>
+          
           <h1 className="text-5xl md:text-7xl font-bold mb-6">
             <span className="bg-gradient-primary bg-clip-text text-transparent">
               Eric Owiredu
@@ -33,8 +43,12 @@ const Hero = () => {
             <span className="text-foreground">Akumia Lartey</span>
           </h1>
           
-          <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-            Full-Stack Developer crafting exceptional digital experiences with modern technologies
+          <p className="text-xl md:text-2xl text-muted-foreground mb-4 max-w-2xl mx-auto">
+            Founder & CEO | UI/UX Designer | Full-Stack Developer
+          </p>
+          
+          <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+            Founder of PingedPort, Kayrico Creative Studio & Erkis Prints
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
