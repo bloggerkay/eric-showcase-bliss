@@ -158,7 +158,7 @@ const Contact = () => {
               </div>
             </Card>
             
-            <Card className="p-6 bg-card/50 backdrop-blur-sm border-border/50">
+            <Card className="p-6 bg-card/50 backdrop-blur-sm border-border/50 follow-me-card">
               <h3 className="text-xl font-bold mb-6">Follow Me</h3>
               <div className="flex space-x-4">
                 {socialLinks.map((social, index) => (
