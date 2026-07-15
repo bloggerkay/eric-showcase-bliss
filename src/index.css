@@ -336,4 +336,24 @@ All colors MUST be HSL.
   #contact p {
     margin-bottom: 0.25rem !important;
   }
+
+  /* Hide empty Follow Me card in print */
+  #contact .card:has(h3:contains("Follow Me")),
+  #contact [class*="Card"]:has(h3:contains("Follow Me")) {
+    display: none !important;
+  }
+
+  /* Make custom skill bullets black in print */
+  .skill-bullet {
+    background: black !important;
+  }
+
+  /* Compact experience badges */
+  #about span.inline-block[class*="rounded-full"] {
+    padding: 0.125rem 0.5rem !important;
+    font-size: 9pt !important;
+    border: 1px solid #999 !important;
+    background: white !important;
+    color: black !important;
+  }
 }
