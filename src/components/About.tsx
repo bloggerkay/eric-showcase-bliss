@@ -229,7 +229,7 @@ const About = () => {
                 <ul className="space-y-2">
                   {skillGroup.skills.map((skill, skillIndex) => (
                     <li key={skillIndex} className="text-muted-foreground flex items-center">
-                      <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0"></span>
+                      <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0 skill-bullet"></span>
                       {skill}
                     </li>
                   ))}
