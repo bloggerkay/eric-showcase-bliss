@@ -51,6 +51,19 @@ const About = () => {
       ]
     },
     {
+      title: 'Team Lead (Internship)',
+      company: 'Fundbridge Africa',
+      location: 'Ghana',
+      period: '2024',
+      type: 'Internship',
+      achievements: [
+        'Led a cross-functional team in developing an accountability app designed to promote transparency and responsibility',
+        'Architected and built a companion web extension to extend app functionality across browser environments',
+        'Coordinated sprint planning, task delegation, and code reviews to ensure timely delivery of features',
+        'Collaborated with stakeholders to define product requirements and iterate on user feedback'
+      ]
+    },
+    {
       title: 'Head of Software Development & UI/UX Designer',
       company: 'Joesik Solutions Limited',
       location: 'Accra',
