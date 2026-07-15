@@ -53,7 +53,7 @@ const About = () => {
     {
       title: 'Team Lead (Internship)',
       company: 'Fundbridge Africa',
-      location: 'Ghana',
+      location: 'Remote',
       period: '2024',
       type: 'Internship',
       achievements: [
