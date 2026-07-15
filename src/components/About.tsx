@@ -280,7 +280,7 @@ const About = () => {
             <ul className="space-y-3">
               {education.map((edu, index) => (
                 <li key={index} className="text-muted-foreground flex items-start">
-                  <span className="w-2 h-2 bg-primary rounded-full mr-3 mt-2 flex-shrink-0"></span>
+                  <span className="w-2 h-2 bg-primary rounded-full mr-3 mt-2 flex-shrink-0 skill-bullet"></span>
                   {edu}
                 </li>
               ))}
