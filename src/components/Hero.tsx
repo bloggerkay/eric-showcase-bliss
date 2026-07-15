@@ -2,6 +2,7 @@ import { Button } from '@/components/ui/button';
 import { ArrowDown, Github, Linkedin, Mail } from 'lucide-react';
 import heroBg from '@/assets/hero-bg.jpg';
 import ericPhoto from '@/assets/eric-photo.jpg';
+import ResumeDownloadButton from './ResumeDownloadButton';
 
 const Hero = () => {
   const scrollToSection = (sectionId: string) => {
@@ -51,7 +52,7 @@ const Hero = () => {
             Founder of PingedPort, Kayrico Creative Studio & Erkis Prints
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12 flex-wrap">
             <Button 
               size="lg"
               className="bg-gradient-primary hover:shadow-glow-primary transition-all duration-300 transform hover:scale-105 px-8 py-3"
@@ -67,6 +68,11 @@ const Hero = () => {
             >
               Get In Touch
             </Button>
+            <ResumeDownloadButton 
+              size="lg"
+              variant="outline"
+              className="border-primary text-primary hover:bg-primary/10 px-8 py-3"
+            />
           </div>
           
           {/* Social Links */}

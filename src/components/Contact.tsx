@@ -66,7 +66,7 @@ const Contact = () => {
         
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {/* Contact Form */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-2 contact-form-container">
             <Card className="p-8 bg-card/50 backdrop-blur-sm border-border/50">
               <h3 className="text-2xl font-bold mb-6">Send Me a Message</h3>
               <form onSubmit={handleSubmit} className="space-y-6">

@@ -14,7 +14,7 @@ interface ProjectCardProps {
 const ProjectCard = ({ title, description, technologies, liveUrl, githubUrl, image }: ProjectCardProps) => {
   return (
     <Card className="group overflow-hidden bg-card/50 backdrop-blur-sm border-border/50 hover:border-primary/50 transition-all duration-300 hover:shadow-glow-secondary">
-      <div className="aspect-video bg-gradient-secondary relative overflow-hidden">
+      <div className="aspect-video bg-gradient-secondary relative overflow-hidden project-card-media print:hidden">
         {image ? (
           <img 
             src={image} 
@@ -28,7 +28,7 @@ const ProjectCard = ({ title, description, technologies, liveUrl, githubUrl, ima
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
         
-        <div className="absolute bottom-4 right-4 flex space-x-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <div className="absolute bottom-4 right-4 flex space-x-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300 print:hidden">
           {liveUrl && (
             <Button
               size="sm"
