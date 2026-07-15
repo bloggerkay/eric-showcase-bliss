@@ -144,7 +144,7 @@ const Contact = () => {
                     href={info.href}
                     className="flex items-center space-x-3 p-3 rounded-lg hover:bg-primary/10 transition-colors group"
                   >
-                    <div className="w-10 h-10 bg-gradient-primary rounded-lg flex items-center justify-center group-hover:shadow-glow-primary transition-all duration-300">
+                    <div className="w-10 h-10 bg-gradient-primary rounded-lg flex items-center justify-center group-hover:shadow-glow-primary transition-all duration-300 contact-icon">
                       <info.icon className="w-5 h-5 text-white" />
                     </div>
                     <div>
