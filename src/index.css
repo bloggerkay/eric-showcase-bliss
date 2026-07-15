@@ -338,8 +338,7 @@ All colors MUST be HSL.
   }
 
   /* Hide empty Follow Me card in print */
-  #contact .card:has(h3:contains("Follow Me")),
-  #contact [class*="Card"]:has(h3:contains("Follow Me")) {
+  .follow-me-card {
     display: none !important;
   }
 
@@ -355,5 +354,23 @@ All colors MUST be HSL.
     border: 1px solid #999 !important;
     background: white !important;
     color: black !important;
+  }
+
+  /* Contact info icons */
+  #contact .contact-icon {
+    background: #eee !important;
+    box-shadow: none !important;
+  }
+
+  #contact .contact-icon svg,
+  #contact .text-green-500,
+  #contact .text-green-500 + span,
+  #contact .availability-card span {
+    color: black !important;
+  }
+
+  #contact .availability-card .animate-pulse {
+    background: black !important;
+    animation: none !important;
   }
 }
