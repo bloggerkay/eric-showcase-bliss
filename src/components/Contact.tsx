@@ -66,7 +66,7 @@ const Contact = () => {
         
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {/* Contact Form */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-2 contact-form-container">
             <Card className="p-8 bg-card/50 backdrop-blur-sm border-border/50">
               <h3 className="text-2xl font-bold mb-6">Send Me a Message</h3>
               <form onSubmit={handleSubmit} className="space-y-6">
@@ -144,7 +144,7 @@ const Contact = () => {
                     href={info.href}
                     className="flex items-center space-x-3 p-3 rounded-lg hover:bg-primary/10 transition-colors group"
                   >
-                    <div className="w-10 h-10 bg-gradient-primary rounded-lg flex items-center justify-center group-hover:shadow-glow-primary transition-all duration-300">
+                    <div className="w-10 h-10 bg-gradient-primary rounded-lg flex items-center justify-center group-hover:shadow-glow-primary transition-all duration-300 contact-icon">
                       <info.icon className="w-5 h-5 text-white" />
                     </div>
                     <div>
@@ -158,7 +158,7 @@ const Contact = () => {
               </div>
             </Card>
             
-            <Card className="p-6 bg-card/50 backdrop-blur-sm border-border/50">
+            <Card className="p-6 bg-card/50 backdrop-blur-sm border-border/50 follow-me-card">
               <h3 className="text-xl font-bold mb-6">Follow Me</h3>
               <div className="flex space-x-4">
                 {socialLinks.map((social, index) => (
@@ -175,7 +175,7 @@ const Contact = () => {
               </div>
             </Card>
             
-            <Card className="p-6 bg-card/50 backdrop-blur-sm border-border/50">
+            <Card className="p-6 bg-card/50 backdrop-blur-sm border-border/50 availability-card">
               <h3 className="text-xl font-bold mb-4">Availability</h3>
               <div className="flex items-center space-x-2 mb-2">
                 <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>

@@ -1,11 +1,13 @@
 import { Card } from '@/components/ui/card';
 import { Code, Database, Globe, Smartphone, Users, Award, BookOpen, Languages } from 'lucide-react';
+import ResumeDownloadButton from './ResumeDownloadButton';
 
 const About = () => {
   const coreSkills = [
     { category: 'UI/UX Design', skills: ['Wireframing', 'Prototyping', 'User Research', 'Journey Mapping', 'Usability Testing'] },
     { category: 'Design Tools', skills: ['Figma', 'Adobe XD', 'Photoshop', 'Illustrator', 'Adobe Creative Suite'] },
     { category: 'Web Development', skills: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'SEO', 'CMS Management'] },
+    { category: 'Cloud & Automation', skills: ['AWS Hosting', 'Cloud Deployment', 'Microsoft Power Automate', 'Workflow Automation', 'Monitoring & Backups'] },
     { category: 'Marketing & Engagement', skills: ['Social Media Strategy', 'Brand Storytelling', 'CRM Familiarity', 'Google Ads'] },
     { category: 'Operating Systems & Mobile', skills: ['Windows', 'macOS', 'iOS', 'Android', 'System Administration'] },
     { category: 'IT Support & Networking', skills: ['Networking', 'Helpdesk Ticketing', 'Remote Access Software', 'Hardware Configuration', 'IT Service Desk', 'CompTIA A+'] },
@@ -61,6 +63,19 @@ const About = () => {
         'Architected and built a companion web extension to extend app functionality across browser environments',
         'Coordinated sprint planning, task delegation, and code reviews to ensure timely delivery of features',
         'Collaborated with stakeholders to define product requirements and iterate on user feedback'
+      ]
+    },
+    {
+      title: 'Freelance Cloud & Automation Specialist',
+      company: 'Freelance',
+      location: 'Remote',
+      period: '2023 – Present',
+      type: 'Freelance',
+      achievements: [
+        'Gained hands-on freelance experience deploying and managing applications on AWS hosting infrastructure',
+        'Built and maintained cloud-hosted websites and web services with a focus on reliability, performance, and cost efficiency',
+        'Implemented automation workflows using Microsoft Power Automate on AWS-hosted environments to streamline business processes',
+        'Configured monitoring, backups, and security best practices for cloud-hosted client projects'
       ]
     },
     {
@@ -188,16 +203,19 @@ const About = () => {
             About <span className="bg-gradient-primary bg-clip-text text-transparent">Me</span>
           </h2>
           <div className="max-w-4xl mx-auto">
-            <p className="text-xl text-muted-foreground mb-6">
+          <p className="text-xl text-muted-foreground mb-6">
               Creative UI/UX Designer, Web Developer, and IT Specialist with 6+ years of diverse experience spanning user
-              interface design, web development, content creation, IT support, and customer engagement. Founder of PingedPort (software development company), 
+              interface design, web development, content creation, IT support, cloud hosting, and customer engagement. Founder of PingedPort (software development company), 
               Kayrico Creative Studio (creative design company), and Erkis Prints (fashion company).
             </p>
             <p className="text-lg text-muted-foreground">
               Skilled in blending human-centered design with technical expertise to deliver solutions that enhance usability, 
               strengthen brand identity, and improve customer satisfaction. Adept at wireframing, prototyping, usability testing, 
-              and responsive design, with a proven track record of helping businesses grow their online presence and customer loyalty.
+              responsive design, AWS hosting, and Power Automate automation, with a proven track record of helping businesses grow their online presence and customer loyalty.
             </p>
+            <div className="mt-8">
+              <ResumeDownloadButton size="lg" />
+            </div>
           </div>
         </div>
 
@@ -211,7 +229,7 @@ const About = () => {
                 <ul className="space-y-2">
                   {skillGroup.skills.map((skill, skillIndex) => (
                     <li key={skillIndex} className="text-muted-foreground flex items-center">
-                      <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0"></span>
+                      <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0 skill-bullet"></span>
                       {skill}
                     </li>
                   ))}
@@ -242,7 +260,7 @@ const About = () => {
                 <ul className="space-y-2">
                   {job.achievements.map((achievement, achIndex) => (
                     <li key={achIndex} className="text-muted-foreground flex items-start">
-                      <span className="w-2 h-2 bg-primary rounded-full mr-3 mt-2 flex-shrink-0"></span>
+                      <span className="w-2 h-2 bg-primary rounded-full mr-3 mt-2 flex-shrink-0 skill-bullet"></span>
                       {achievement}
                     </li>
                   ))}
@@ -262,7 +280,7 @@ const About = () => {
             <ul className="space-y-3">
               {education.map((edu, index) => (
                 <li key={index} className="text-muted-foreground flex items-start">
-                  <span className="w-2 h-2 bg-primary rounded-full mr-3 mt-2 flex-shrink-0"></span>
+                  <span className="w-2 h-2 bg-primary rounded-full mr-3 mt-2 flex-shrink-0 skill-bullet"></span>
                   {edu}
                 </li>
               ))}
@@ -277,11 +295,11 @@ const About = () => {
               </div>
               <ul className="space-y-2">
                 <li className="text-muted-foreground flex items-center">
-                  <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0"></span>
+                  <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0 skill-bullet"></span>
                   Vice President, AYPA
                 </li>
                 <li className="text-muted-foreground flex items-center">
-                  <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0"></span>
+                  <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0 skill-bullet"></span>
                   Vice President, NUAS
                 </li>
               </ul>

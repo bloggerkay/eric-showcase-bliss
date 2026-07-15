@@ -113,3 +113,264 @@ All colors MUST be HSL.
     @apply bg-background text-foreground;
   }
 }
+
+/* Print styles for resume/PDF download */
+@media print {
+  @page {
+    margin: 0.5in;
+    size: auto;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 12pt !important;
+  }
+
+  /* Hide interactive/non-content elements */
+  nav,
+  footer,
+  .theme-toggle,
+  .scroll-indicator,
+  [class*="animate-bounce"],
+  [class*="animate-pulse"],
+  button[onClick*="scrollToSection"],
+  button[onClick*="open"],
+  .floating-elements,
+  [class*="blur-3xl"],
+  #graphics,
+  .contact-form-container,
+  .resume-download-btn {
+    display: none !important;
+  }
+
+  /* Reset section backgrounds and spacing for print */
+  section {
+    background: white !important;
+    color: black !important;
+    padding: 0.75rem 0 !important;
+    margin: 0 !important;
+    min-height: auto !important;
+  }
+
+  /* Ensure content is visible */
+  .bg-background,
+  .bg-card,
+  [class*="bg-card"],
+  [class*="backdrop-blur"],
+  [class*="bg-gradient"] {
+    background: white !important;
+    background-image: none !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+  }
+
+  /* Text colors */
+  .text-foreground,
+  .text-muted-foreground,
+  .text-primary,
+  [class*="text-primary"],
+  [class*="bg-clip-text"] {
+    color: black !important;
+    background: none !important;
+    -webkit-text-fill-color: black !important;
+  }
+
+  /* Links */
+  a {
+    color: black !important;
+    text-decoration: underline !important;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 10pt;
+    word-break: break-all;
+  }
+
+  /* Cards */
+  .card,
+  [class*="Card"] {
+    border: 1px solid #ccc !important;
+    background: white !important;
+    box-shadow: none !important;
+    padding: 0.5rem !important;
+    margin-bottom: 0.5rem !important;
+    page-break-inside: avoid;
+  }
+
+  /* Images */
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+    page-break-inside: avoid;
+  }
+
+  /* Grid adjustments - use compact multi-column layouts */
+  #about .grid,
+  #projects .grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0.75rem !important;
+  }
+
+  #contact .grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0.75rem !important;
+  }
+
+  /* Page breaks */
+  h2,
+  h3 {
+    page-break-after: avoid;
+  }
+
+  .card,
+  [class*="Card"] {
+    page-break-inside: avoid;
+  }
+
+  /* Reduce hero size for print */
+  #hero {
+    min-height: auto !important;
+    padding-top: 1rem !important;
+    text-align: center !important;
+  }
+
+  #hero img {
+    width: 120px !important;
+    height: 120px !important;
+    margin: 0 auto !important;
+  }
+
+  /* Typography adjustments */
+  h1 {
+    font-size: 28pt !important;
+    margin-bottom: 0.25rem !important;
+  }
+
+  h2 {
+    font-size: 18pt !important;
+    margin-bottom: 0.75rem !important;
+    margin-top: 1rem !important;
+  }
+
+  h3 {
+    font-size: 14pt !important;
+    margin-bottom: 0.25rem !important;
+  }
+
+  p,
+  li {
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+  }
+
+  /* Hide all buttons in print output */
+  button {
+    display: none !important;
+  }
+
+  /* Ensure section headings stand out */
+  section h2 {
+    border-bottom: 2px solid #333 !important;
+    padding-bottom: 0.25rem !important;
+  }
+
+  /* Suppress URL display for mailto/tel/anchor links */
+  a[href^="mailto"]::after,
+  a[href^="tel"]::after,
+  a[href^="#"]::after {
+    content: "" !important;
+  }
+
+  /* Make list markers black */
+  li::marker {
+    color: black !important;
+  }
+
+  /* Compact project cards in print */
+  #projects .card,
+  #projects [class*="Card"] {
+    padding: 0.75rem !important;
+  }
+
+  #projects h3 {
+    font-size: 13pt !important;
+    margin-bottom: 0.25rem !important;
+  }
+
+  #projects p {
+    font-size: 10pt !important;
+    line-height: 1.35 !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  /* Compact technology badges */
+  #projects span[class*="rounded-full"] {
+    padding: 0.125rem 0.5rem !important;
+    font-size: 9pt !important;
+    border: 1px solid #999 !important;
+    background: white !important;
+    color: black !important;
+  }
+
+  /* Contact section - single column, compact */
+  #contact .grid {
+    display: block !important;
+  }
+
+  #contact .card,
+  #contact [class*="Card"] {
+    padding: 0.75rem !important;
+    margin-bottom: 0.5rem !important;
+  }
+
+  #contact p {
+    margin-bottom: 0.25rem !important;
+  }
+
+  /* Hide empty Follow Me card in print */
+  .follow-me-card {
+    display: none !important;
+  }
+
+  /* Make custom skill bullets black in print */
+  .skill-bullet {
+    background: black !important;
+  }
+
+  /* Compact experience badges */
+  #about span.inline-block[class*="rounded-full"] {
+    padding: 0.125rem 0.5rem !important;
+    font-size: 9pt !important;
+    border: 1px solid #999 !important;
+    background: white !important;
+    color: black !important;
+  }
+
+  /* Contact info icons */
+  #contact .contact-icon {
+    background: #eee !important;
+    box-shadow: none !important;
+  }
+
+  #contact .contact-icon svg,
+  #contact .text-green-500,
+  #contact .text-green-500 + span,
+  #contact .availability-card span {
+    color: black !important;
+  }
+
+  #contact .availability-card .animate-pulse {
+    background: black !important;
+    animation: none !important;
+  }
+}
