@@ -6,8 +6,10 @@ const About = () => {
     { category: 'UI/UX Design', skills: ['Wireframing', 'Prototyping', 'User Research', 'Journey Mapping', 'Usability Testing'] },
     { category: 'Design Tools', skills: ['Figma', 'Adobe XD', 'Photoshop', 'Illustrator', 'Adobe Creative Suite'] },
     { category: 'Web Development', skills: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'SEO', 'CMS Management'] },
-    { category: 'Marketing & Engagement', skills: ['Social Media Strategy', 'Brand Storytelling', 'CRM Familiarity'] },
-    { category: 'IT & Support', skills: ['Hardware/Software Troubleshooting', 'Networking', 'POS & System Management'] },
+    { category: 'Marketing & Engagement', skills: ['Social Media Strategy', 'Brand Storytelling', 'CRM Familiarity', 'Google Ads'] },
+    { category: 'Operating Systems & Mobile', skills: ['Windows', 'macOS', 'iOS', 'Android', 'System Administration'] },
+    { category: 'IT Support & Networking', skills: ['Networking', 'Helpdesk Ticketing', 'Remote Access Software', 'Hardware Configuration', 'IT Service Desk', 'CompTIA A+'] },
+    { category: 'Management & Infrastructure', skills: ['Technical Documentation', 'User Administration', 'Project Management', 'Risk Assessment', 'IT Compliance', 'POS Systems', 'Strategy Development'] },
     { category: 'Soft Skills', skills: ['Client Communication', 'Critical Thinking', 'Leadership', 'Analytical Problem-Solving'] }
   ];
 
