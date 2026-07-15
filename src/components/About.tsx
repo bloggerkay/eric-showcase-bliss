@@ -6,8 +6,10 @@ const About = () => {
     { category: 'UI/UX Design', skills: ['Wireframing', 'Prototyping', 'User Research', 'Journey Mapping', 'Usability Testing'] },
     { category: 'Design Tools', skills: ['Figma', 'Adobe XD', 'Photoshop', 'Illustrator', 'Adobe Creative Suite'] },
     { category: 'Web Development', skills: ['WordPress', 'HTML', 'CSS', 'JavaScript', 'SEO', 'CMS Management'] },
-    { category: 'Marketing & Engagement', skills: ['Social Media Strategy', 'Brand Storytelling', 'CRM Familiarity'] },
-    { category: 'IT & Support', skills: ['Hardware/Software Troubleshooting', 'Networking', 'POS & System Management'] },
+    { category: 'Marketing & Engagement', skills: ['Social Media Strategy', 'Brand Storytelling', 'CRM Familiarity', 'Google Ads'] },
+    { category: 'Operating Systems & Mobile', skills: ['Windows', 'macOS', 'iOS', 'Android', 'System Administration'] },
+    { category: 'IT Support & Networking', skills: ['Networking', 'Helpdesk Ticketing', 'Remote Access Software', 'Hardware Configuration', 'IT Service Desk', 'CompTIA A+'] },
+    { category: 'Management & Infrastructure', skills: ['Technical Documentation', 'User Administration', 'Project Management', 'Risk Assessment', 'IT Compliance', 'POS Systems', 'Strategy Development'] },
     { category: 'Soft Skills', skills: ['Client Communication', 'Critical Thinking', 'Leadership', 'Analytical Problem-Solving'] }
   ];
 
@@ -84,13 +86,82 @@ const About = () => {
         'Enhanced online visibility through SEO and performance optimization',
         'Integrated UI/UX principles into web projects for better navigation and engagement'
       ]
+    },
+    {
+      title: 'Social Media Manager',
+      company: 'Freelance',
+      location: 'Kumasi',
+      period: 'January 2023 – Present',
+      type: 'Freelance',
+      achievements: [
+        'Manage and optimize social media accounts and digital communication channels for a diverse portfolio of clients',
+        'Increased audience engagement by 25% through analytics-driven content strategies and data-led troubleshooting',
+        'Troubleshoot platform integration issues and manage technical synchronization across iOS and Android apps',
+        'Resolve user access challenges and provide first-line technical support for social media management tools'
+      ]
+    },
+    {
+      title: 'IT Support Specialist',
+      company: 'Kwame Nkrumah University of Science and Technology (KNUST)',
+      location: 'Kumasi',
+      period: 'January 2020 – Present',
+      type: 'Contract',
+      achievements: [
+        'Troubleshoot hardware, software, and networking issues, resolving over 20 helpdesk tickets daily',
+        'Resolve system operation challenges and website-related issues across Windows and macOS environments',
+        'Configure and diagnose network settings for faculty and students, ensuring high-speed connectivity and security',
+        'Perform hardware configuration and software updates on university workstations and mobile devices (iOS/Android)'
+      ]
+    },
+    {
+      title: 'Web Developer',
+      company: 'Freelance',
+      location: 'Kumasi',
+      period: 'January 2019 – Present',
+      type: 'Freelance',
+      achievements: [
+        'Develop and deploy responsive websites for academic and private firms, optimizing for cross-platform performance',
+        'Manage technical deployments and performance optimization, improving page load speeds by 30%',
+        'Resolve backend server issues and maintain technical documentation for all client web assets',
+        'Diagnose UI/UX challenges to ensure seamless user experiences across mobile and desktop browsers'
+      ]
+    },
+    {
+      title: 'Graphics Designer',
+      company: 'Freelance (D5 Innovate, Mehra Multimedia)',
+      location: 'Kumasi',
+      period: 'January 2018 – Present',
+      type: 'Freelance',
+      achievements: [
+        'Deliver branding and visual design solutions, specializing in logo design and digital brand identity',
+        'Manage marketing visuals and creative assets using the Adobe Suite',
+        'Configure digital assets for multi-platform marketing campaigns across social and web interfaces',
+        'Troubleshoot file format and rendering issues for print and digital media to ensure high-quality production'
+      ]
+    },
+    {
+      title: 'Content Writer',
+      company: 'GHnewsfile & Others',
+      location: 'Kumasi',
+      period: 'January 2017 – Present',
+      type: 'Freelance',
+      achievements: [
+        'Create engaging technical content and digital content strategies for major media platforms',
+        'Manage content workflows and cover global trends in technology and digital news',
+        'Produce technical documentation and user guides for digital platform features and tools',
+        'Resolve content publishing errors and optimize SEO strategies for increased visibility'
+      ]
     }
   ];
 
   const education = [
-    'Diploma, Information Technology – Kumasi Technical University',
-    'Google IT Support Certification',
-    'Google Cybersecurity Certification', 
+    'Bachelor of Science (BSc) in Computer Science (In Progress)',
+    'Diploma in Information Technology Support – Alison',
+    'Diploma in Information Technology – Kumasi Technical University',
+    'Google IT Support Professional Certificate – Google (June 2023)',
+    'Google Cybersecurity Certification – Google (August 2023)',
+    'CompTIA A+ – CompTIA (January 2023)',
+    'AWS for Beginners – Great Learning Academy (December 2022)',
     'Google Digital Marketing & Ads Certification',
     'SoloLearn HTML Certification',
     'Additional UX/UI Design Training (Self-Paced, Figma/Adobe XD Projects)'
