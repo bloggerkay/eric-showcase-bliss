@@ -295,11 +295,11 @@ const About = () => {
               </div>
               <ul className="space-y-2">
                 <li className="text-muted-foreground flex items-center">
-                  <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0"></span>
+                  <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0 skill-bullet"></span>
                   Vice President, AYPA
                 </li>
                 <li className="text-muted-foreground flex items-center">
-                  <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0"></span>
+                  <span className="w-2 h-2 bg-primary rounded-full mr-3 flex-shrink-0 skill-bullet"></span>
                   Vice President, NUAS
                 </li>
               </ul>
