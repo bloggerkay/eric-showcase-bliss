@@ -175,7 +175,7 @@ const Contact = () => {
               </div>
             </Card>
             
-            <Card className="p-6 bg-card/50 backdrop-blur-sm border-border/50">
+            <Card className="p-6 bg-card/50 backdrop-blur-sm border-border/50 availability-card">
               <h3 className="text-xl font-bold mb-4">Availability</h3>
               <div className="flex items-center space-x-2 mb-2">
                 <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
