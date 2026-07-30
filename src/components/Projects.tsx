@@ -1,7 +1,15 @@
 import ProjectCard from './ProjectCard';
+import dannyCookeryPreview from '@/assets/danny-cookery-ui.png.asset.json';
 
 const Projects = () => {
   const projects = [
+    {
+      title: 'Danny Cookery — WordPress UI',
+      description: 'Complete WordPress UI design system for a food brand: landing page, article/blog, shop, product detail and about pages with a clean editorial layout and consistent components.',
+      technologies: ['Figma', 'UI/UX Design', 'WordPress', 'Design System'],
+      liveUrl: 'https://www.figma.com/design/xyj2xxJqdrX4fFx6dG2W8W/Danny-Cookery-Wordpress-UI?node-id=0-1&t=1Qx9X89jnicWTh9o-1',
+      image: dannyCookeryPreview.url
+    },
     {
       title: 'Instant LoanFlow',
       description: 'Advanced loan management system with automated workflows, real-time processing, and comprehensive analytics. Built with modern TypeScript architecture for financial institutions.',
@@ -123,6 +131,7 @@ const Projects = () => {
               technologies={project.technologies}
               liveUrl={project.liveUrl}
               githubUrl={project.githubUrl}
+              image={project.image}
             />
           ))}
         </div>
