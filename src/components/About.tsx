@@ -1,5 +1,5 @@
 import { Card } from '@/components/ui/card';
-import { Code, Database, Globe, Smartphone, Users, Award, BookOpen, Languages } from 'lucide-react';
+import { Code, Database, Globe, Smartphone, Users, Award, BookOpen, Languages, ExternalLink } from 'lucide-react';
 import ResumeDownloadButton from './ResumeDownloadButton';
 import dannyCookeryPreview from '@/assets/danny-cookery-ui.png.asset.json';
 
