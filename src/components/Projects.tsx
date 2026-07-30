@@ -131,6 +131,7 @@ const Projects = () => {
               technologies={project.technologies}
               liveUrl={project.liveUrl}
               githubUrl={project.githubUrl}
+              image={project.image}
             />
           ))}
         </div>
