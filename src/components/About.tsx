@@ -282,6 +282,21 @@ const About = () => {
                     </span>
                   </div>
                 </div>
+                {'preview' in job && job.preview && (
+                  <a
+                    href={'links' in job && job.links ? job.links[0].url : undefined}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block mb-4 rounded-lg overflow-hidden border border-border/50 print:hidden"
+                  >
+                    <img
+                      src={job.preview}
+                      alt={`${job.title} Figma design preview`}
+                      loading="lazy"
+                      className="w-full object-cover hover:scale-[1.02] transition-transform duration-300"
+                    />
+                  </a>
+                )}
                 <ul className="space-y-2">
                   {job.achievements.map((achievement, achIndex) => (
                     <li key={achIndex} className="text-muted-foreground flex items-start">
@@ -290,6 +305,22 @@ const About = () => {
                     </li>
                   ))}
                 </ul>
+                {'links' in job && job.links && (
+                  <div className="flex flex-wrap gap-3 mt-4">
+                    {job.links.map((link, linkIndex) => (
+                      <a
+                        key={linkIndex}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-3 py-1.5 text-sm text-primary border border-primary/30 rounded-full hover:bg-primary/10 transition-colors"
+                      >
+                        <ExternalLink className="w-3.5 h-3.5 print:hidden" />
+                        {link.label}
+                      </a>
+                    ))}
+                  </div>
+                )}
               </Card>
             ))}
           </div>
