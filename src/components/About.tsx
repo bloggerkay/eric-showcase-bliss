@@ -1,6 +1,7 @@
 import { Card } from '@/components/ui/card';
-import { Code, Database, Globe, Smartphone, Users, Award, BookOpen, Languages } from 'lucide-react';
+import { Code, Database, Globe, Smartphone, Users, Award, BookOpen, Languages, ExternalLink } from 'lucide-react';
 import ResumeDownloadButton from './ResumeDownloadButton';
+import dannyCookeryPreview from '@/assets/danny-cookery-ui.png.asset.json';
 
 const About = () => {
   const coreSkills = [
@@ -63,6 +64,30 @@ const About = () => {
         'Architected and built a companion web extension to extend app functionality across browser environments',
         'Coordinated sprint planning, task delegation, and code reviews to ensure timely delivery of features',
         'Collaborated with stakeholders to define product requirements and iterate on user feedback'
+      ]
+    },
+    {
+      title: 'UI/UX Designer — Danny Cookery (WordPress UI)',
+      company: 'Kayrico Creative Studio',
+      location: 'Remote',
+      period: '2025',
+      type: 'Design Project',
+      preview: dannyCookeryPreview.url,
+      links: [
+        {
+          label: 'Figma Design File',
+          url: 'https://www.figma.com/design/xyj2xxJqdrX4fFx6dG2W8W/Danny-Cookery-Wordpress-UI?node-id=0-1&t=1Qx9X89jnicWTh9o-1'
+        },
+        {
+          label: 'Project Overview',
+          url: 'https://www.figma.com/design/xyj2xxJqdrX4fFx6dG2W8W/Danny-Cookery-Wordpress-UI'
+        }
+      ],
+      achievements: [
+        'Designed a complete WordPress UI kit for a food and cookery brand covering landing page, article, shop, product detail and about pages',
+        'Built a reusable design system with consistent typography, buttons, cards and navigation components across all page templates',
+        'Created an editorial, image-led layout optimised for recipe content, product merchandising and conversion',
+        'Delivered developer-ready specs in Figma for direct handoff to WordPress theme implementation'
       ]
     },
     {
@@ -257,6 +282,21 @@ const About = () => {
                     </span>
                   </div>
                 </div>
+                {'preview' in job && job.preview && (
+                  <a
+                    href={'links' in job && job.links ? job.links[0].url : undefined}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block mb-4 rounded-lg overflow-hidden border border-border/50 print:hidden"
+                  >
+                    <img
+                      src={job.preview}
+                      alt={`${job.title} Figma design preview`}
+                      loading="lazy"
+                      className="w-full object-cover hover:scale-[1.02] transition-transform duration-300"
+                    />
+                  </a>
+                )}
                 <ul className="space-y-2">
                   {job.achievements.map((achievement, achIndex) => (
                     <li key={achIndex} className="text-muted-foreground flex items-start">
@@ -265,6 +305,22 @@ const About = () => {
                     </li>
                   ))}
                 </ul>
+                {'links' in job && job.links && (
+                  <div className="flex flex-wrap gap-3 mt-4">
+                    {job.links.map((link, linkIndex) => (
+                      <a
+                        key={linkIndex}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-3 py-1.5 text-sm text-primary border border-primary/30 rounded-full hover:bg-primary/10 transition-colors"
+                      >
+                        <ExternalLink className="w-3.5 h-3.5 print:hidden" />
+                        {link.label}
+                      </a>
+                    ))}
+                  </div>
+                )}
               </Card>
             ))}
           </div>
