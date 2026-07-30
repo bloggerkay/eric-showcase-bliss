@@ -66,6 +66,30 @@ const About = () => {
       ]
     },
     {
+      title: 'UI/UX Designer — Danny Cookery (WordPress UI)',
+      company: 'Kayrico Creative Studio',
+      location: 'Remote',
+      period: '2025',
+      type: 'Design Project',
+      preview: dannyCookeryPreview.url,
+      links: [
+        {
+          label: 'Figma Design File',
+          url: 'https://www.figma.com/design/xyj2xxJqdrX4fFx6dG2W8W/Danny-Cookery-Wordpress-UI?node-id=0-1&t=1Qx9X89jnicWTh9o-1'
+        },
+        {
+          label: 'Project Overview',
+          url: 'https://www.figma.com/design/xyj2xxJqdrX4fFx6dG2W8W/Danny-Cookery-Wordpress-UI'
+        }
+      ],
+      achievements: [
+        'Designed a complete WordPress UI kit for a food and cookery brand covering landing page, article, shop, product detail and about pages',
+        'Built a reusable design system with consistent typography, buttons, cards and navigation components across all page templates',
+        'Created an editorial, image-led layout optimised for recipe content, product merchandising and conversion',
+        'Delivered developer-ready specs in Figma for direct handoff to WordPress theme implementation'
+      ]
+    },
+    {
       title: 'Freelance Cloud & Automation Specialist',
       company: 'Freelance',
       location: 'Remote',
